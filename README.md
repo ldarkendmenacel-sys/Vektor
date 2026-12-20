@@ -4,15 +4,14 @@
 
 <br/>
 
-[![Latest Release](https://shields.io)](https://github.com)
-[![Total Downloads](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
-[![SHA-256 Verified Updates](https://shields.io)](https://github.com)
+[![Latest Release](https://img.shields.io/github/v/release/ldarkendmenacel-sys/Vektor?style=for-the-badge&label=release&color=E11D48&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/ldarkendmenacel-sys/Vektor/total?style=for-the-badge&label=downloads&color=FB7185&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-1E293B?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
+[![SHA-256 Verified Updates](https://img.shields.io/badge/updates-SHA--256%20verified-9F1239?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
 
-<p><strong><a href="https://github.com">Download v0.4.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com">Report a Bug</a></p>
+<p><strong><a href="https://github.com/ldarkendmenacel-sys/Vektor/releases/latest">Download v0.4.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com/ldarkendmenacel-sys/Vektor/releases">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com/ldarkendmenacel-sys/Vektor/issues/new">Report a Bug</a></p>
 
 </div>
-
 
 ---
 
@@ -60,7 +59,7 @@ Switching profiles replaces `data\7952987A\settings.ini` cleanly so leftover ove
 
 ## Quick Start
 
-1. Download **`Vektor-0.4.0-win64.zip`** from the [latest release](https://github.com).
+1. Download **`Vektor-0.4.0-win64.zip`** from the [latest release](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest).
 2. Extract into a standard writable folder (avoid `Program Files`).
 3. Run **`Vektor.exe`** (Windows 10 / 11 x64 with current NVIDIA, AMD, or Intel GPU drivers).
 4. Pick your `game_scarlett_master.exe` via **Select Game** or the **Games** page, select a profile on **Overview**, and press **PLAY**.
@@ -81,12 +80,17 @@ Switching profiles replaces `data\7952987A\settings.ini` cleanly so leftover ove
 
 Every release publishes two files: **`Vektor-0.4.0-win64.zip`** and **`Vektor-0.4.0-win64.zip.sha256`**. On boot, the updater verifies the SHA-256 digest before extracting and creates a rollback snapshot under `backups\pre-*`.
 
-```text
-data\                    # Per-title config (including data\7952987A\settings.ini)
-mods\                    # User .dll and .asi plugins (.disabled when toggled off)
-mods-config.json         # Safe Mode (LARP_NO_MODS=1) & Plugin Host selection
-controls.ini             # Custom keyboard and controller bindings
-game-path.txt            # Active game folder launched by PLAY
-games.json               # Registered game folders shown on the Games page
-vektor-state.json        # Launcher UI state
-update-url.txt           # Release feed endpoint
+    data\                    # Per-title config (including data\7952987A\settings.ini)
+    mods\                    # User .dll and .asi plugins (.disabled when toggled off)
+    mods-config.json         # Safe Mode (LARP_NO_MODS=1) & Plugin Host selection
+    controls.ini             # Custom keyboard and controller bindings
+    game-path.txt            # Active game folder launched by PLAY
+    games.json               # Registered game folders shown on the Games page
+    vektor-state.json        # Launcher UI state
+    update-url.txt           # Release feed endpoint
+
+</details>
+
+## Reporting Issues
+
+Open an issue on [GitHub Issues](https://github.com/ldarkendmenacel-sys/Vektor/issues/new) with your version badge (`v0.4.0`), GPU and CPU model, reproduction steps, and the zip exported from the **Diagnostics** button (`logs\vektor-diagnostics-*.zip`).
