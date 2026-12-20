@@ -12,6 +12,7 @@
 
 </div>
 
+
 ---
 
 Vektor pairs the `bin\vektor-engine.exe` runtime with the portable **Vektor Control Deck** (`Vektor.exe`), in-game telemetry and tuning overlays (`F9` / `F10`), dedicated `Mods` and `Games` management pages, benchmark CSV logging, and SHA-256 verified auto-updates.
