@@ -1,0 +1,50 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="VEKTOR Control Deck Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07070B"/>
+      <stop offset="55%" stop-color="#0F0911"/>
+      <stop offset="100%" stop-color="#190A13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="16%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#E11D48" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A0915"/>
+      <stop offset="35%" stop-color="#E11D48"/>
+      <stop offset="50%" stop-color="#FFA4B6">
+        <animate attributeName="offset" values="0.15;0.85;0.15" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="65%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#2A0915"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FB7185" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+  <polygon points="0,0 1168,0 1200,32 1200,300 32,300 0,268" fill="url(#bg)" stroke="#2F1824" stroke-width="2"/>
+  <polygon points="0,0 1168,0 1200,32 1200,300 32,300 0,268" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1200" height="300" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1168" height="4" fill="url(#rail)"/>
+  <polyline points="2,248 2,268 34,298 156,298" fill="none" stroke="#FB7185" stroke-width="2.5"/>
+  <polyline points="1040,2 1168,2 1198,32 1198,86" fill="none" stroke="#E11D48" stroke-width="2.5"/>
+  <g transform="translate(118,86) scale(5.3)">
+    <path d="M 2,3 L 7.2,3 L 12,16 L 16.8,3 L 22,3 L 14,21 L 10,21 Z" fill="#E11D48"/>
+    <path d="M 8.6,3 L 15.4,3 L 12,11.8 Z" fill="#FB7185"/>
+  </g>
+  <text x="292" y="156" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="10" fill="#FFFFFF">VEKTOR</text>
+  <rect x="768" y="102" width="106" height="34" rx="5" fill="#26101A" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="821" y="125" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#FFA4B6">v0.4.0</text>
+  <text x="296" y="198" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="2.4" fill="#C4C4D8">CONTROL DECK  &#x2022;  WINDOWS X64 RUNTIME  &#x2022;  MODS &amp; OVERLAYS</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#9E9EB8">
+    <rect x="296" y="222" width="142" height="28" rx="4" fill="#130E18" stroke="#2D2336"/>
+    <text x="367" y="241" text-anchor="middle" fill="#FB7185">F9 TELEMETRY</text>
+    <rect x="448" y="222" width="148" height="28" rx="4" fill="#130E18" stroke="#2D2336"/>
+    <text x="522" y="241" text-anchor="middle" fill="#E2E8F0">F10 TUNING</text>
+    <rect x="606" y="222" width="144" height="28" rx="4" fill="#130E18" stroke="#2D2336"/>
+    <text x="678" y="241" text-anchor="middle" fill="#E2E8F0">DLL / ASI MODS</text>
+    <rect x="760" y="222" width="152" height="28" rx="4" fill="#130E18" stroke="#2D2336"/>
+    <text x="836" y="241" text-anchor="middle" fill="#E2E8F0">SHA-256 AUTO</text>
+  </g>
+</svg>
