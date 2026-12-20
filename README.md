@@ -1,50 +1,71 @@
-Vektor
+<div align="center">
 
-Vektor is a Windows x64 Xbox Series X emulator pairing the custom runtime (bin\larp.exe) with the Vektor Control Deck launcher (Vektor.exe), custom in-game telemetry and tuning overlays, benchmark logging, and SHA-256 verified updates.
+# VEKTOR
 
-Features
+**Windows x64 Xbox Series X emulator runtime & Control Deck launcher**
 
-• Control Deck Launcher: Chamfered dark UI with hardware vendor detection (NVIDIA, AMD, Intel), live CPU and RAM readouts, sidebar version badge (v0.2.0), clickable settings snapshot tiles, and live PLAY / RUNNING process state.
-• Clean Preset Switching: Switch between PS5 Pro, XSX, Series S, High End PC, Default, and Low-End (6 GB) with full-file replacement on data\7952987A\settings.ini so leftover overrides from higher presets do not inflate VRAM.
-• In-Game Telemetry Blade (F9): Cycles between Compact, Expanded, and hidden views with live FPS, frame times, CPU/RAM metrics, and dedicated VRAM readouts.
-• In-Game Tuning Drawer (F10): Slide-out right-side drawer with pinned preset buttons, Q/E tab cycling, Esc close, and border highlights on settings modified from the active preset or requiring a restart.
-• Benchmark CSV Logger (Shift+F9): Records frame times, average FPS, 1% / 0.1% lows, and peak dedicated VRAM into timestamped CSV files under logs\bench-*.csv.
-• Built-In Tools (Controls, Rollback, Diagnostics): Rebind controls.ini entries directly in the launcher, restore prior snapshots from backups\pre-*, or export logs, config files, and hardware specs into logs\vektor-diagnostics-*.zip.
-• Verified Auto-Updater: Checks GitHub Releases on boot, locks the launcher with a progress window until updated, verifies Vektor-0.2.0-win64.zip.sha256 before extraction, and backs up prior binaries automatically.
+[![Release](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](https://github.com)
+[![Verification](https://shields.io)](https://github.com)
 
-Requirements
+[Download Latest (`0.4.0`)](https://github.com) · [All Releases](https://github.com) · [Report a Bug](https://github.com)
 
-• Windows 10 or Windows 11 (64-bit)
-• Dedicated GPU with current drivers (6 GB VRAM minimum for Low-End (6 GB), 12 GB+ recommended for higher presets)
+</div>
 
-Quick Start
+---
 
-1. Open the Releases page on ldarkendmenacel-sys/Vektor and download Vektor-0.2.0-win64.zip.
-2. Extract the archive into a normal folder (avoid Program Files).
-3. Run Vektor.exe, pick a tuning profile on Overview, and click PLAY.
+Vektor pairs the `bin\vektor-engine.exe` runtime with the portable **Vektor Control Deck** (`Vektor.exe`), in-game telemetry and tuning overlays (`F9` / `F10`), dedicated `Mods` and `Games` management pages, benchmark CSV logging, and SHA-256 verified auto-updates.
 
-Release Assets
+> **Note:** No game files, dumps, BIOS images, or private keys are included. Bring your own `game_scarlett_master.exe`.
 
-• Vektor-0.2.0-win64.zip — Full Windows x64 emulator and launcher bundle
-• Vektor-launcher-0.2.0.zip — Lightweight launcher-only bundle (Vektor.exe, scripts, icon, version.txt, and assets\)
-• Vektor-0.2.0-win64.zip.sha256 — SHA-256 digest checked before extracting updates
+## Highlights (`v0.4.0`)
 
-Files Preserved Across Updates
+| Area | What it does |
+| :--- | :--- |
+| **Control Deck (`Vektor.exe`)** | Portable launcher with NVIDIA, AMD, and Intel vendor detection, live CPU/RAM readouts, split `Overview` dashboard, and hover-animated quick actions |
+| **Tuning Profiles** | Clean full-file replacement on `data\7952987A\settings.ini` for `PS5 Pro`, `XSX`, `Series S`, `High End PC`, `Default`, and `Low-End (6 GB)` |
+| **`Mods` Page** | Dedicated in-window page for `.dll` and `.asi` plugins inside `mods\` with search filtering, `.disabled` toggling, `Safe Mode` (`LARP_NO_MODS=1`), and `Plugin Host` (`LARP_PLUGIN_HOST`) selection |
+| **`Games` Page** | Register multiple `game_scarlett_master.exe` folders in `games.json` and switch which build `PLAY` targets |
+| **`F9` Telemetry Overlay** | Displays FPS (`frame_generation` scaled when enabled), frame-time graph, VRAM usage, and `Shift+F9` benchmark CSV recording |
+| **`F10` Tuning Drawer** | Interactive slide-out drawer with preset pills, `Apply` write-back, and one-click `Reboot` |
+| **Built-In Utilities** | Key/controller editor (`Controls`), snapshot restore (`Rollback`), 5-file `play.log` rotation, crash exit alerts, and zipped `Diagnostics` export |
 
-Updating in place leaves user data and local configuration untouched:
-• data\ (including data\7952987A\settings.ini)
-• controls.ini
-• vektor-state.json
-• update-url.txt
+## Quick Start
 
-Hotkeys
+1. Download **`Vektor-0.4.0-win64.zip`** from the [latest GitHub release](https://github.com).
+2. Extract the archive into a regular folder (avoid `Program Files`).
+3. Launch **`Vektor.exe`**, select your `game_scarlett_master.exe` via **Select Game** or the **Games** page, pick a tuning profile on **Overview**, and click **PLAY**.
 
-• F9 — Cycle telemetry blade (Compact, Expanded, hidden)
-• Shift+F9 — Start or stop benchmark CSV recording
-• F10 — Toggle the right-side tuning drawer
-• Q / E — Switch tabs while inside the F10 drawer
-• Esc — Close the F10 drawer
+### Requirements
 
-Bug Reports & Community
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **GPU:** Dedicated GPU with current drivers (6 GB VRAM minimum for `Low-End (6 GB)`, 12 GB+ recommended for higher profiles)
 
-When filing an issue or posting in #bug-reports on the Vektor Fluxer server, include your version tag from the top-left pill, your GPU and CPU model, steps to reproduce, and the archive exported by the Diagnostics button. Do not share copyrighted game dumps, BIOS files, or private keys.
+## Controls & Hotkeys
+
+| Shortcut | Action |
+| :--- | :--- |
+| `F9` | Cycle telemetry overlay (Compact, Expanded, hidden) |
+| `Shift + F9` | Start or stop benchmark CSV logging (`logs\bench-*.csv`) |
+| `F10` | Toggle the right-side tuning drawer |
+| `Q` / `E` | Switch tabs inside the `F10` drawer |
+| `Esc` | Close the `F10` drawer |
+
+## Release Assets & Preserved Files
+
+Each release publishes two assets:
+
+- `Vektor-0.4.0-win64.zip` — Full Windows x64 runtime and launcher bundle
+- `Vektor-0.4.0-win64.zip.sha256` — SHA-256 digest checked automatically before updating
+
+In-place updates keep your local configuration and user files untouched:
+
+```text
+data\                    # Per-title config (including data\7952987A\settings.ini)
+mods\                    # Installed .dll / .asi plugins
+mods-config.json         # Safe Mode and Plugin Host preferences
+controls.ini             # Custom keyboard and controller bindings
+game-path.txt            # Active game folder
+games.json               # Saved game library entries
+vektor-state.json        # Launcher state
+update-url.txt           # Release feed URL
