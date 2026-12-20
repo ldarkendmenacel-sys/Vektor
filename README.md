@@ -13,6 +13,7 @@
 
 </div>
 
+
 ---
 
 **Vektor** pairs the Windows x64 `bin\vektor-engine.exe` runtime with the portable **Control Deck** launcher (`Vektor.exe`), in-game telemetry and live tuning overlays (`F9` / `F10`), dedicated `Mods` and `Games` management pages, benchmark CSV capture, and SHA-256 verified auto-updates.
