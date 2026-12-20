@@ -4,11 +4,11 @@
 
 **Windows x64 Xbox Series X emulator runtime & Control Deck launcher**
 
-[![Release](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
-[![Verification](https://shields.io)](https://github.com)
+[![Release](https://img.shields.io/badge/release-v0.4.0-E11D48?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-1E293B?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
+[![Verification](https://img.shields.io/badge/updates-SHA--256%20verified-FB7185?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
 
-[Download Latest (`0.4.0`)](https://github.com) · [All Releases](https://github.com) · [Report a Bug](https://github.com)
+[Download Latest (`0.4.0`)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest) · [All Releases](https://github.com/ldarkendmenacel-sys/Vektor/releases) · [Report a Bug](https://github.com/ldarkendmenacel-sys/Vektor/issues)
 
 </div>
 
