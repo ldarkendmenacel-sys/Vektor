@@ -4,15 +4,14 @@
 
 <br/>
 
-[![Latest Release](https://shields.io)](https://github.com)
-[![Total Downloads](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
-[![SHA-256 Verified Updates](https://shields.io)](https://github.com)
+[![Latest Release](https://img.shields.io/github/v/release/1darkendmenace1-sys/Vektor?style=for-the-badge&label=release&color=E11D48&labelColor=0D0D14)](https://github.com/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/1darkendmenace1-sys/Vektor/total?style=for-the-badge&label=downloads&color=FB7185&labelColor=0D0D14)](https://github.com/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-1E293B?style=for-the-badge&labelColor=0D0D14)](https://github.com/releases/latest)
+[![SHA-256 Verified Updates](https://img.shields.io/badge/updates-SHA--256%20verified-9F1239?style=for-the-badge&labelColor=0D0D14)](https://github.com/releases/latest)
 
-<p><strong><a href="https://github.com">Download v1.0.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com">Report a Bug</a></p>
+<p><strong><a href="https://github.com/releases/latest">Download v1.0.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com/releases">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com/issues/new">Report a Bug</a></p>
 
-
----
+</div>
 
 **Vektor** pairs the Windows x64 `bin\vektor-engine.exe` runtime with the portable **Control Deck** launcher (`Vektor.exe`), in-game telemetry and live tuning overlays (`F9` / `F10`), dedicated `Mods` and `Games` management pages, benchmark CSV capture, and SHA-256 verified auto-updates.
 
