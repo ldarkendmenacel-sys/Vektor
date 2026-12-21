@@ -6,8 +6,8 @@
       <stop offset="1" stop-color="#0B0910"/>
     </linearGradient>
     <radialGradient id="glowL" cx="0.18" cy="0.5" r="0.38">
-      <stop offset="0" stop-color="#E11D48" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="0" stop-color="#6d5dfc" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6d5dfc" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowR" cx="0.86" cy="0.22" r="0.32">
       <stop offset="0" stop-color="#FF7A93" stop-opacity="0.10"/>
@@ -15,14 +15,14 @@
     </radialGradient>
     <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FF7A93"/>
-      <stop offset="0.5" stop-color="#E11D48"/>
+      <stop offset="0.5" stop-color="#6d5dfc"/>
       <stop offset="1" stop-color="#8F0F33"/>
     </linearGradient>
     <linearGradient id="topRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="0" stop-color="#6d5dfc" stop-opacity="0"/>
       <stop offset="0.35" stop-color="#FF7A93" stop-opacity="0.85"/>
-      <stop offset="0.65" stop-color="#E11D48" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="0.65" stop-color="#6d5dfc" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#6d5dfc" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="1" y="1" width="1278" height="358" rx="20"/>
@@ -54,7 +54,7 @@
     <!-- Bento capability pills -->
     <g font-family="Consolas, ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="1.1">
       <rect x="294" y="232" width="174" height="34" rx="8" fill="#181224" stroke="#352747" stroke-width="1"/>
-      <text x="381" y="254" text-anchor="middle" fill="#FB7185">FIRST-RUN SETUP</text>
+      <text x="381" y="254" text-anchor="middle" fill="#9b8cff">FIRST-RUN SETUP</text>
 
       <rect x="480" y="232" width="166" height="34" rx="8" fill="#181224" stroke="#2B223B" stroke-width="1"/>
       <text x="563" y="254" text-anchor="middle" fill="#D6D1E4">PIPELINE PREWARM</text>
