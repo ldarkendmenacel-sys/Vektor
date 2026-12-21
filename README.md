@@ -4,6 +4,7 @@
 
 <br/>
 
+![VEKTOR 1.0.0 Control Deck](assets/vektor-banner-1.0.svg)
 [![Latest Release](https://img.shields.io/github/v/release/ldarkendmenacel-sys/Vektor?style=for-the-badge&label=release&color=E11D48&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/ldarkendmenacel-sys/Vektor/total?style=for-the-badge&label=downloads&color=FB7185&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-1E293B?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
