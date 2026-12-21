@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="docs/vektor-banner.svg" alt="VEKTOR Control Deck" width="100%" />
+<img src="vektor-banner-1.0.svg" alt="VEKTOR 1.0.0 Control Deck" width="100%" />
 
 <br/>
 
-![VEKTOR 1.0.0 Control Deck](assets/vektor-banner-1.0.svg)
-[![Latest Release](https://img.shields.io/github/v/release/ldarkendmenacel-sys/Vektor?style=for-the-badge&label=release&color=E11D48&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/ldarkendmenacel-sys/Vektor/total?style=for-the-badge&label=downloads&color=FB7185&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%20x64-1E293B?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
-[![SHA-256 Verified Updates](https://img.shields.io/badge/updates-SHA--256%20verified-9F1239?style=for-the-badge&labelColor=0D0D14)](https://github.com/ldarkendmenacel-sys/Vektor/releases/latest)
+[![Latest Release](https://shields.io)](https://github.com)
+[![Total Downloads](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](https://github.com)
+[![SHA-256 Verified Updates](https://shields.io)](https://github.com)
 
-<p><strong><a href="https://github.com/ldarkendmenacel-sys/Vektor/releases/latest">Download v0.4.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com/ldarkendmenacel-sys/Vektor/releases">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com/ldarkendmenacel-sys/Vektor/issues/new">Report a Bug</a></p>
+<p><strong><a href="https://github.com">Download v1.0.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com">Report a Bug</a></p>
 
 </div>
+
 
 ---
 
