@@ -11,8 +11,6 @@
 
 <p><strong><a href="https://github.com">Download v1.0.0 (Win64)</a></strong> &nbsp;&#8226;&nbsp; <a href="https://github.com">Release Archive</a> &nbsp;&#8226;&nbsp; <a href="https://github.com">Report a Bug</a></p>
 
-</div>
-
 
 ---
 
