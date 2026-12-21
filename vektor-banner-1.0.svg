@@ -1,4 +1,4 @@
-<svg xmlns="http://w3.org" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Vektor Control Deck Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Vektor Control Deck Banner">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0b12" />
@@ -19,34 +19,24 @@
       <stop offset="100%" stop-color="#5b46f6" />
     </linearGradient>
   </defs>
-
   <rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#bg)" stroke="#6d5dfc" stroke-opacity="0.28" stroke-width="2" />
   <rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#glowLeft)" />
   <rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#glowRight)" />
-
   <rect x="82" y="72" width="136" height="136" rx="24" fill="#12121d" stroke="#9b8cff" stroke-opacity="0.28" stroke-width="1.5" />
   <path d="M119 106 L139 106 L150 149 L161 106 L181 106 L160 174 L140 174 Z" fill="url(#accentV)" />
-
   <text x="256" y="132" fill="#f4f3ff" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="10">VEKTOR</text>
-
   <rect x="598" y="96" width="94" height="32" rx="8" fill="#181826" stroke="#6d5dfc" stroke-opacity="0.65" stroke-width="1.25" />
   <text x="645" y="117" text-anchor="middle" fill="#9b8cff" font-family="Consolas, ui-monospace, monospace" font-size="14" font-weight="700">v1.0.0</text>
-
   <text x="258" y="164" fill="#a8a6c5" font-family="Consolas, ui-monospace, monospace" font-size="13.5" letter-spacing="2.2">CONTROL DECK  •  WINDOWS X64 RUNTIME  •  PORTABLE LAUNCHER</text>
-
   <g font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">
     <rect x="258" y="188" width="154" height="28" rx="6" fill="#181826" stroke="#6d5dfc" stroke-opacity="0.7" />
     <text x="335" y="206" text-anchor="middle" fill="#9b8cff">FIRST-RUN SETUP</text>
-
     <rect x="424" y="188" width="152" height="28" rx="6" fill="#141422" stroke="#9b8cff" stroke-opacity="0.22" />
     <text x="500" y="206" text-anchor="middle" fill="#c7c5df">PIPELINE PREWARM</text>
-
     <rect x="588" y="188" width="132" height="28" rx="6" fill="#141422" stroke="#9b8cff" stroke-opacity="0.22" />
     <text x="654" y="206" text-anchor="middle" fill="#c7c5df">F9 TELEMETRY</text>
-
     <rect x="732" y="188" width="112" height="28" rx="6" fill="#141422" stroke="#9b8cff" stroke-opacity="0.22" />
     <text x="788" y="206" text-anchor="middle" fill="#c7c5df">F10 TUNING</text>
-
     <rect x="856" y="188" width="128" height="28" rx="6" fill="#141422" stroke="#9b8cff" stroke-opacity="0.22" />
     <text x="920" y="206" text-anchor="middle" fill="#c7c5df">SHA-256 AUTO</text>
   </g>
